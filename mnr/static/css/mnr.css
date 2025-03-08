@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+/* .navbar {
+    background-color: brown;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.group {
+    display: flex;
+    gap: 30px;
+}
+.name {
+    color: white;
+    font-weight: bolder;
+    font-size: 30px;
+}
+.group > p {
+    color: white;
+    font-weight: bolder;
+    font-size: 20px;
+    cursor: pointer;
+}
+.group > p:hover {
+    text-decoration: underline;
+}
+.groupbutton {
+    display: flex;
+    gap: 20px;
+}
+.button1 {
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    color: red;
+    font-weight: 800;
+    font-family: 'Times New Roman', Times, serif;
+}
+.button2 {
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+}
+.cook{
+    background-color: yellow;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 200px;
+}
+.recipe{
+    background-color: greenyellow;
+    display: flex;
+    justify-content: space-around;
+    align-items: left;
+    padding: 50px;
+    margin-bottom: 20px;
+    column-span:20px;
+    margin-top: 20px;
+} */
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.dark-mode {
+    background-color: #1a202c;
+    color: white;
+}
+
+.dark-mode .bg-blue-400 {
+    background-color: #2d3748;
+}
+
+.dark-mode .bg-yellow-200 {
+    background-color: #4a5568;
+}
+
+.dark-mode .bg-green-600 {
+    background-color: #2c7a7b;
+}
+
+.dark-mode .hover\:bg-blue-400:hover {
+    background-color: #2a4365;
+}
+
+.dark-mode .hover\:bg-blue-500:hover {
+    background-color: #2b6cb0;
+}
+
+.dark-mode .hover\:bg-red-800:hover {
+    background-color: #9b2c2c;
+}
+
+.dark-mode .hover\:bg-green-700:hover {
+    background-color: #2f855a;
+}
+
+button {
+    background-color: #4CAF50; /* Green */
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@keyframes color-swipe {
+    0% {
+        color: red;
+    }
+    25% {
+        color: blue;
+    }
+    50% {
+        color: green;
+    }
+    75% {
+        color: orange;
+    }
+    100% {
+        color: red;
+    }
+}
+
+#intro {
+    animation: color-swipe 5s linear infinite;
+}
+body.light-mode main {
+    background-image: url('/static/img/light.jpg');
+    background-size: cover;
+    background-position: center;
+    color: black;
+}
+
+body.dark-mode main {
+    background-image: url('/static/img/dark.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* Ensure other elements' text colors adapt to the theme */
+nav, .text-white {
+    color: inherit;
+}
+
+button {
+    color: inherit;
+}
